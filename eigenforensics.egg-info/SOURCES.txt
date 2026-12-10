@@ -1,0 +1,10 @@
+LICENSE
+README.md
+setup.py
+eigenforensics/__init__.py
+eigenforensics/core.py
+eigenforensics/disciplines.py
+eigenforensics.egg-info/PKG-INFO
+eigenforensics.egg-info/SOURCES.txt
+eigenforensics.egg-info/dependency_links.txt
+eigenforensics.egg-info/top_level.txt

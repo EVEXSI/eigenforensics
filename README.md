@@ -1,5 +1,23 @@
 # eigenforensics
 
+
+## Install
+
+```bash
+pip install eigenforensics
+```
+
+## 60-second demo
+
+```bash
+python examples/demo.py
+```
+
+![demo](docs/demo.gif)
+
+Every claim in the demo is recomputed at runtime from the package's own constants. If a number stops
+recomputing, the demo fails — that is the point.
+
 **Eigenforensic framework — AEMDAS audit sequence, six disciplines, eigenvalue decomposition of institutional suppression.**
 
 Author: Steven Crawford-Maggard (EVEZ666)
