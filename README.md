@@ -125,3 +125,8 @@ MIT
 - Author: Steven Crawford-Maggard (EVEZ666)
 
 ⧢⦟⧢⧢⦟⧢⧢⦟⧢⥋
+
+
+## Hire the author
+
+Records pipelines, verification architecture, agentic systems: steven.crawfordmaggard@gmail.com — EVIDENT pilot $7,500, deployments from $25,000.
